@@ -1,0 +1,2248 @@
+[
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/",
+    "time": 1764274293.2348876,
+    "stats": {
+      "url": "https://www.google.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 180,
+      "fcp_ms": 88,
+      "ts": 1764274293434
+    },
+    "system_snapshot": {
+      "cpu_percent": 46.4,
+      "ram_total": 8361132032,
+      "ram_used": 7213240320,
+      "ram_free": 1147891712,
+      "ram_percent": 86.3,
+      "swap_total": 3008106496,
+      "swap_used": 1057148928,
+      "timestamp": 1764274293.5483048
+    },
+    "time": 1764274293.5483203
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 892,
+      "fcp_ms": 712,
+      "ts": 1764274310767
+    },
+    "system_snapshot": {
+      "cpu_percent": 4.2,
+      "ram_total": 8361132032,
+      "ram_used": 7213645824,
+      "ram_free": 1147486208,
+      "ram_percent": 86.3,
+      "swap_total": 3008106496,
+      "swap_used": 1057148928,
+      "timestamp": 1764274310.8837798
+    },
+    "time": 1764274310.8837914
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 725,
+      "fcp_ms": 596,
+      "ts": 1764274320983
+    },
+    "system_snapshot": {
+      "cpu_percent": 4.0,
+      "ram_total": 8361132032,
+      "ram_used": 7216463872,
+      "ram_free": 1144668160,
+      "ram_percent": 86.3,
+      "swap_total": 3008106496,
+      "swap_used": 1057148928,
+      "timestamp": 1764274321.0911334
+    },
+    "time": 1764274321.0911427
+  },
+  {
+    "type": "kill",
+    "pid": 3648,
+    "ok": true,
+    "time": 1764274339.595572
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.youtube.com/",
+    "time": 1764274386.0667186,
+    "stats": {
+      "url": "https://www.youtube.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.youtube.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.youtube.com/",
+      "type": "Optimized",
+      "load_time_ms": 2565,
+      "fcp_ms": 1464,
+      "ts": 1764274388655
+    },
+    "system_snapshot": {
+      "cpu_percent": 82.8,
+      "ram_total": 8361132032,
+      "ram_used": 7621095424,
+      "ram_free": 740036608,
+      "ram_percent": 91.1,
+      "swap_total": 3008106496,
+      "swap_used": 1112113152,
+      "timestamp": 1764274388.7899299
+    },
+    "time": 1764274388.7899375
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/",
+    "time": 1764274481.1752415,
+    "stats": {
+      "url": "https://www.google.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 266,
+      "fcp_ms": 92,
+      "ts": 1764274481456
+    },
+    "system_snapshot": {
+      "cpu_percent": 10.7,
+      "ram_total": 8361132032,
+      "ram_used": 7344214016,
+      "ram_free": 1016918016,
+      "ram_percent": 87.8,
+      "swap_total": 3008106496,
+      "swap_used": 1106477056,
+      "timestamp": 1764274481.5775025
+    },
+    "time": 1764274481.5775113
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 3245,
+      "fcp_ms": 1584,
+      "ts": 1764274488723
+    },
+    "system_snapshot": {
+      "cpu_percent": 37.5,
+      "ram_total": 8361132032,
+      "ram_used": 7440973824,
+      "ram_free": 920158208,
+      "ram_percent": 89.0,
+      "swap_total": 3008106496,
+      "swap_used": 1106477056,
+      "timestamp": 1764274488.832419
+    },
+    "time": 1764274488.8326097
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/",
+    "time": 1764274516.5638807,
+    "stats": {
+      "url": "https://www.google.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 298,
+      "fcp_ms": 84,
+      "ts": 1764274516871
+    },
+    "system_snapshot": {
+      "cpu_percent": 18.5,
+      "ram_total": 8361132032,
+      "ram_used": 7398342656,
+      "ram_free": 962789376,
+      "ram_percent": 88.5,
+      "swap_total": 3008106496,
+      "swap_used": 1105887232,
+      "timestamp": 1764274516.984782
+    },
+    "time": 1764274516.9847887
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/",
+    "time": 1764274945.851036,
+    "stats": {
+      "url": "https://www.google.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 198,
+      "fcp_ms": 80,
+      "ts": 1764274946059
+    },
+    "system_snapshot": {
+      "cpu_percent": 32.1,
+      "ram_total": 8361132032,
+      "ram_used": 7275130880,
+      "ram_free": 1086001152,
+      "ram_percent": 87.0,
+      "swap_total": 3008106496,
+      "swap_used": 1046347775,
+      "timestamp": 1764274946.1713715
+    },
+    "time": 1764274946.171382
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 774,
+      "fcp_ms": 616,
+      "ts": 1764274953413
+    },
+    "system_snapshot": {
+      "cpu_percent": 8.0,
+      "ram_total": 8361132032,
+      "ram_used": 7261564928,
+      "ram_free": 1099567104,
+      "ram_percent": 86.8,
+      "swap_total": 3008106496,
+      "swap_used": 1046347775,
+      "timestamp": 1764274953.5244713
+    },
+    "time": 1764274953.524483
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 2203,
+      "fcp_ms": 1536,
+      "ts": 1764274959688
+    },
+    "system_snapshot": {
+      "cpu_percent": 3.6,
+      "ram_total": 8361132032,
+      "ram_used": 7307517952,
+      "ram_free": 1053614080,
+      "ram_percent": 87.4,
+      "swap_total": 3008106496,
+      "swap_used": 1045954560,
+      "timestamp": 1764274959.7931921
+    },
+    "time": 1764274959.7931995
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/",
+    "time": 1764274979.017482,
+    "stats": {
+      "url": "https://www.google.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 202,
+      "fcp_ms": 56,
+      "ts": 1764274979227
+    },
+    "system_snapshot": {
+      "cpu_percent": 29.2,
+      "ram_total": 8361132032,
+      "ram_used": 7258828800,
+      "ram_free": 1102303232,
+      "ram_percent": 86.8,
+      "swap_total": 3008106496,
+      "swap_used": 1042198528,
+      "timestamp": 1764274979.3342326
+    },
+    "time": 1764274979.3342397
+  },
+  {
+    "type": "kill",
+    "pid": 7152,
+    "ok": true,
+    "time": 1764275046.1730278
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/",
+    "time": 1764275842.2370806,
+    "stats": {
+      "url": "https://www.google.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Original (Proxied)",
+      "load_time_ms": 17,
+      "fcp_ms": "N/A",
+      "ts": 1764275842262
+    },
+    "system_snapshot": {
+      "cpu_percent": 86.2,
+      "ram_total": 8361132032,
+      "ram_used": 6884397056,
+      "ram_free": 1476734976,
+      "ram_percent": 82.3,
+      "swap_total": 3008106496,
+      "swap_used": 920158208,
+      "timestamp": 1764275842.370059
+    },
+    "time": 1764275842.3700652
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 217,
+      "fcp_ms": 88,
+      "ts": 1764275842461
+    },
+    "system_snapshot": {
+      "cpu_percent": 85.7,
+      "ram_total": 8361132032,
+      "ram_used": 6892204032,
+      "ram_free": 1468928000,
+      "ram_percent": 82.4,
+      "swap_total": 3008106496,
+      "swap_used": 920158208,
+      "timestamp": 1764275842.593668
+    },
+    "time": 1764275842.5936768
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 769,
+      "fcp_ms": 640,
+      "ts": 1764275849309
+    },
+    "system_snapshot": {
+      "cpu_percent": 16.0,
+      "ram_total": 8361132032,
+      "ram_used": 6885523456,
+      "ram_free": 1475608576,
+      "ram_percent": 82.4,
+      "swap_total": 3008106496,
+      "swap_used": 920158208,
+      "timestamp": 1764275849.4304445
+    },
+    "time": 1764275849.4304545
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.youtube.com/?tab=w1",
+    "time": 1764275855.9579139,
+    "stats": {
+      "url": "https://www.youtube.com/?tab=w1",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.youtube.com/?tab=w1",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.youtube.com/?tab=w1",
+      "type": "Original (Proxied)",
+      "load_time_ms": 41,
+      "fcp_ms": "N/A",
+      "ts": 1764275856022
+    },
+    "system_snapshot": {
+      "cpu_percent": 57.1,
+      "ram_total": 8361132032,
+      "ram_used": 6916272128,
+      "ram_free": 1444859904,
+      "ram_percent": 82.7,
+      "swap_total": 3008106496,
+      "swap_used": 920158208,
+      "timestamp": 1764275856.812248
+    },
+    "time": 1764275856.8122537
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.youtube.com/?tab=w1",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.youtube.com/?tab=w1",
+      "type": "Optimized",
+      "load_time_ms": 3020,
+      "fcp_ms": 996,
+      "ts": 1764275859001
+    },
+    "system_snapshot": {
+      "cpu_percent": 40.7,
+      "ram_total": 8361132032,
+      "ram_used": 7105220608,
+      "ram_free": 1255911424,
+      "ram_percent": 85.0,
+      "swap_total": 3008106496,
+      "swap_used": 920158208,
+      "timestamp": 1764275859.1056023
+    },
+    "time": 1764275859.105606
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.youtube.com/",
+    "time": 1764276977.066893,
+    "stats": {
+      "url": "https://www.youtube.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.youtube.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.youtube.com/",
+      "type": "Original (Proxied)",
+      "load_time_ms": 32,
+      "fcp_ms": "N/A",
+      "ts": 1764276977139
+    },
+    "system_snapshot": {
+      "cpu_percent": 58.3,
+      "ram_total": 8361132032,
+      "ram_used": 7309279232,
+      "ram_free": 1051852800,
+      "ram_percent": 87.4,
+      "swap_total": 3008106496,
+      "swap_used": 1153646592,
+      "timestamp": 1764276977.9284575
+    },
+    "time": 1764276977.9284654
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.youtube.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.youtube.com/",
+      "type": "Optimized",
+      "load_time_ms": 2290,
+      "fcp_ms": 1280,
+      "ts": 1764276979397
+    },
+    "system_snapshot": {
+      "cpu_percent": 67.9,
+      "ram_total": 8361132032,
+      "ram_used": 7300272128,
+      "ram_free": 1060859904,
+      "ram_percent": 87.3,
+      "swap_total": 3008106496,
+      "swap_used": 1153646592,
+      "timestamp": 1764276979.5109591
+    },
+    "time": 1764276979.5109687
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/",
+    "time": 1764277019.6951447,
+    "stats": {
+      "url": "https://www.google.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 6,
+        "original_length": 21430,
+        "optimized_length": 8754
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Original (Proxied)",
+      "load_time_ms": 51,
+      "fcp_ms": "N/A",
+      "ts": 1764277019758
+    },
+    "system_snapshot": {
+      "cpu_percent": 66.7,
+      "ram_total": 8361132032,
+      "ram_used": 7115882496,
+      "ram_free": 1245249536,
+      "ram_percent": 85.1,
+      "swap_total": 3008106496,
+      "swap_used": 1154379776,
+      "timestamp": 1764277019.862939
+    },
+    "time": 1764277019.8629444
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 218,
+      "fcp_ms": 120,
+      "ts": 1764277019925
+    },
+    "system_snapshot": {
+      "cpu_percent": 45.8,
+      "ram_total": 8361132032,
+      "ram_used": 7125938176,
+      "ram_free": 1235193856,
+      "ram_percent": 85.2,
+      "swap_total": 3008106496,
+      "swap_used": 1154379776,
+      "timestamp": 1764277020.038044
+    },
+    "time": 1764277020.0380545
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjJKlvZoLiYywNbbMX3GCh2sR-LB-S5&gbv=1",
+    "time": 1764277030.6403687,
+    "stats": {
+      "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjJKlvZoLiYywNbbMX3GCh2sR-LB-S5&gbv=1",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 5,
+        "original_length": 84423,
+        "optimized_length": 1314
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjJKlvZoLiYywNbbMX3GCh2sR-LB-S5&gbv=1",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjJKlvZoLiYywNbbMX3GCh2sR-LB-S5&gbv=1",
+      "type": "Original (Proxied)",
+      "load_time_ms": 21,
+      "fcp_ms": "N/A",
+      "ts": 1764277030669
+    },
+    "system_snapshot": {
+      "cpu_percent": 20.0,
+      "ram_total": 8361132032,
+      "ram_used": 7113973760,
+      "ram_free": 1247158272,
+      "ram_percent": 85.1,
+      "swap_total": 3008106496,
+      "swap_used": 1154379776,
+      "timestamp": 1764277030.775086
+    },
+    "time": 1764277030.7750902
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjJKlvZoLiYywNbbMX3GCh2sR-LB-S5&gbv=1",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjJKlvZoLiYywNbbMX3GCh2sR-LB-S5&gbv=1",
+      "type": "Optimized",
+      "load_time_ms": 23,
+      "fcp_ms": "N/A",
+      "ts": 1764277030670
+    },
+    "system_snapshot": {
+      "cpu_percent": 20.7,
+      "ram_total": 8361132032,
+      "ram_used": 7113969664,
+      "ram_free": 1247162368,
+      "ram_percent": 85.1,
+      "swap_total": 3008106496,
+      "swap_used": 1154379776,
+      "timestamp": 1764277030.78141
+    },
+    "time": 1764277030.7814412
+  },
+  {
+    "type": "kill",
+    "pid": 17344,
+    "ok": true,
+    "time": 1764277063.814686
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjJKlvZoLiYywNbbMX3GCh2sR-LB-S5&gbv=1",
+    "time": 1764277072.8068535,
+    "stats": {
+      "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjJKlvZoLiYywNbbMX3GCh2sR-LB-S5&gbv=1",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjJKlvZoLiYywNbbMX3GCh2sR-LB-S5&gbv=1",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjJKlvZoLiYywNbbMX3GCh2sR-LB-S5&gbv=1",
+      "type": "Original (Proxied)",
+      "load_time_ms": 16,
+      "fcp_ms": "N/A",
+      "ts": 1764277072833
+    },
+    "system_snapshot": {
+      "cpu_percent": 92.0,
+      "ram_total": 8361132032,
+      "ram_used": 6512066560,
+      "ram_free": 1849065472,
+      "ram_percent": 77.9,
+      "swap_total": 3008106496,
+      "swap_used": 1151627264,
+      "timestamp": 1764277072.9495838
+    },
+    "time": 1764277072.94959
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjJKlvZoLiYywNbbMX3GCh2sR-LB-S5&gbv=1",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjJKlvZoLiYywNbbMX3GCh2sR-LB-S5&gbv=1",
+      "type": "Optimized",
+      "load_time_ms": 106,
+      "fcp_ms": "N/A",
+      "ts": 1764277072923
+    },
+    "system_snapshot": {
+      "cpu_percent": 100.0,
+      "ram_total": 8361132032,
+      "ram_used": 6506516480,
+      "ram_free": 1854615552,
+      "ram_percent": 77.8,
+      "swap_total": 3008106496,
+      "swap_used": 1151627264,
+      "timestamp": 1764277073.037409
+    },
+    "time": 1764277073.0374138
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/search?q=ramayan&sca_esv=3f40fa7dc3b23699&hl=en-IN&gbv=1&ie=UTF-8&emsg=SG_REL&sei=T7soacuwNNHY4-EPjNPo-QM",
+    "time": 1764277079.6274107,
+    "stats": {
+      "url": "https://www.google.com/search?q=ramayan&sca_esv=3f40fa7dc3b23699&hl=en-IN&gbv=1&ie=UTF-8&emsg=SG_REL&sei=T7soacuwNNHY4-EPjNPo-QM",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/search?q=ramayan&sca_esv=3f40fa7dc3b23699&hl=en-IN&gbv=1&ie=UTF-8&emsg=SG_REL&sei=T7soacuwNNHY4-EPjNPo-QM",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/search?q=ramayan&sca_esv=3f40fa7dc3b23699&hl=en-IN&gbv=1&ie=UTF-8&emsg=SG_REL&sei=T7soacuwNNHY4-EPjNPo-QM",
+      "type": "Original (Proxied)",
+      "load_time_ms": 21,
+      "fcp_ms": "N/A",
+      "ts": 1764277079659
+    },
+    "system_snapshot": {
+      "cpu_percent": 48.3,
+      "ram_total": 8361132032,
+      "ram_used": 6498037760,
+      "ram_free": 1863094272,
+      "ram_percent": 77.7,
+      "swap_total": 3008106496,
+      "swap_used": 1151627264,
+      "timestamp": 1764277079.7652
+    },
+    "time": 1764277079.7652056
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/search?q=ramayan&sca_esv=3f40fa7dc3b23699&hl=en-IN&gbv=1&ie=UTF-8&emsg=SG_REL&sei=T7soacuwNNHY4-EPjNPo-QM",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/search?q=ramayan&sca_esv=3f40fa7dc3b23699&hl=en-IN&gbv=1&ie=UTF-8&emsg=SG_REL&sei=T7soacuwNNHY4-EPjNPo-QM",
+      "type": "Optimized",
+      "load_time_ms": 81,
+      "fcp_ms": "N/A",
+      "ts": 1764277079718
+    },
+    "system_snapshot": {
+      "cpu_percent": 19.2,
+      "ram_total": 8361132032,
+      "ram_used": 6501150720,
+      "ram_free": 1859981312,
+      "ram_percent": 77.8,
+      "swap_total": 3008106496,
+      "swap_used": 1151627264,
+      "timestamp": 1764277079.8238363
+    },
+    "time": 1764277079.823844
+  },
+  {
+    "type": "kill",
+    "pid": 16616,
+    "ok": true,
+    "time": 1764277088.0747583
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.youtube.com/",
+    "time": 1764277471.1056223,
+    "stats": {
+      "url": "https://www.youtube.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.youtube.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.youtube.com/",
+      "type": "Original (Proxied)",
+      "load_time_ms": 33,
+      "fcp_ms": "N/A",
+      "ts": 1764277471184
+    },
+    "system_snapshot": {
+      "cpu_percent": 84.0,
+      "ram_total": 8361132032,
+      "ram_used": 6975549440,
+      "ram_free": 1385582592,
+      "ram_percent": 83.4,
+      "swap_total": 3008106496,
+      "swap_used": 1072934912,
+      "timestamp": 1764277472.1964338
+    },
+    "time": 1764277472.1964428
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.youtube.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.youtube.com/",
+      "type": "Optimized",
+      "load_time_ms": 3067,
+      "fcp_ms": 1152,
+      "ts": 1764277474218
+    },
+    "system_snapshot": {
+      "cpu_percent": 86.7,
+      "ram_total": 8361132032,
+      "ram_used": 7093043200,
+      "ram_free": 1268088832,
+      "ram_percent": 84.8,
+      "swap_total": 3008106496,
+      "swap_used": 1072934912,
+      "timestamp": 1764277474.3292727
+    },
+    "time": 1764277474.3292813
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/",
+    "time": 1764277508.4613917,
+    "stats": {
+      "url": "https://www.google.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 6,
+        "original_length": 21394,
+        "optimized_length": 8751
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Original (Proxied)",
+      "load_time_ms": 48,
+      "fcp_ms": "N/A",
+      "ts": 1764277508522
+    },
+    "system_snapshot": {
+      "cpu_percent": 54.2,
+      "ram_total": 8361132032,
+      "ram_used": 7040217088,
+      "ram_free": 1320914944,
+      "ram_percent": 84.2,
+      "swap_total": 3008106496,
+      "swap_used": 1072934912,
+      "timestamp": 1764277508.6267395
+    },
+    "time": 1764277508.6267447
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 210,
+      "fcp_ms": 104,
+      "ts": 1764277508684
+    },
+    "system_snapshot": {
+      "cpu_percent": 38.5,
+      "ram_total": 8361132032,
+      "ram_used": 7046320128,
+      "ram_free": 1314811904,
+      "ram_percent": 84.3,
+      "swap_total": 3008106496,
+      "swap_used": 1072934912,
+      "timestamp": 1764277508.794992
+    },
+    "time": 1764277508.795
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjLEyYoJ2ERsJ1CWd5T49aY0aX7n_EW&gbv=1",
+    "time": 1764277517.1818783,
+    "stats": {
+      "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjLEyYoJ2ERsJ1CWd5T49aY0aX7n_EW&gbv=1",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 5,
+        "original_length": 84533,
+        "optimized_length": 1314
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjLEyYoJ2ERsJ1CWd5T49aY0aX7n_EW&gbv=1",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjLEyYoJ2ERsJ1CWd5T49aY0aX7n_EW&gbv=1",
+      "type": "Original (Proxied)",
+      "load_time_ms": 21,
+      "fcp_ms": "N/A",
+      "ts": 1764277517213
+    },
+    "system_snapshot": {
+      "cpu_percent": 25.0,
+      "ram_total": 8361132032,
+      "ram_used": 7041236992,
+      "ram_free": 1319895040,
+      "ram_percent": 84.2,
+      "swap_total": 3008106496,
+      "swap_used": 1072934912,
+      "timestamp": 1764277517.346085
+    },
+    "time": 1764277517.3460922
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjLEyYoJ2ERsJ1CWd5T49aY0aX7n_EW&gbv=1",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/search?ie=ISO-8859-1&hl=en-IN&source=hp&biw=&bih=&q=ramayan&iflsig=AOw8s4IAAAAAaSjLEyYoJ2ERsJ1CWd5T49aY0aX7n_EW&gbv=1",
+      "type": "Optimized",
+      "load_time_ms": 25,
+      "fcp_ms": "N/A",
+      "ts": 1764277517217
+    },
+    "system_snapshot": {
+      "cpu_percent": 25.0,
+      "ram_total": 8361132032,
+      "ram_used": 7039107072,
+      "ram_free": 1322024960,
+      "ram_percent": 84.2,
+      "swap_total": 3008106496,
+      "swap_used": 1072934912,
+      "timestamp": 1764277517.3481617
+    },
+    "time": 1764277517.3481677
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/",
+    "time": 1764279866.7286572,
+    "stats": {
+      "url": "https://www.google.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 206,
+      "fcp_ms": 92,
+      "ts": 1764279866948
+    },
+    "system_snapshot": {
+      "cpu_percent": 15.4,
+      "ram_total": 8361132032,
+      "ram_used": 7075414016,
+      "ram_free": 1285718016,
+      "ram_percent": 84.6,
+      "swap_total": 3008106496,
+      "swap_used": 859512832,
+      "timestamp": 1764279867.0575166
+    },
+    "time": 1764279867.0575264
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 753,
+      "fcp_ms": 596,
+      "ts": 1764279894232
+    },
+    "system_snapshot": {
+      "cpu_percent": 51.7,
+      "ram_total": 8361132032,
+      "ram_used": 7042523136,
+      "ram_free": 1318608896,
+      "ram_percent": 84.2,
+      "swap_total": 3008106496,
+      "swap_used": 859512832,
+      "timestamp": 1764279894.3388934
+    },
+    "time": 1764279894.338904
+  },
+  {
+    "type": "kill",
+    "pid": 7340,
+    "ok": true,
+    "time": 1764279915.0364618
+  },
+  {
+    "type": "kill",
+    "pid": 3968,
+    "ok": true,
+    "time": 1764279924.2502515
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/",
+    "time": 1764280435.1466076,
+    "stats": {
+      "url": "https://www.google.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 226,
+      "fcp_ms": 92,
+      "ts": 1764280435388
+    },
+    "system_snapshot": {
+      "cpu_percent": 8.3,
+      "ram_total": 8361132032,
+      "ram_used": 7507619840,
+      "ram_free": 853512192,
+      "ram_percent": 89.8,
+      "swap_total": 4088807424,
+      "swap_used": 1100795904,
+      "timestamp": 1764280435.5068727
+    },
+    "time": 1764280435.5068817
+  },
+  {
+    "type": "kill",
+    "pid": 9844,
+    "ok": true,
+    "time": 1764280499.371975
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 2378,
+      "fcp_ms": "N/A",
+      "ts": 1764281405910
+    },
+    "system_snapshot": {
+      "cpu_percent": 93.8,
+      "ram_total": 8361132032,
+      "ram_used": 6900977664,
+      "ram_free": 1460154368,
+      "ram_percent": 82.5,
+      "swap_total": 4088807424,
+      "swap_used": 1361481728,
+      "timestamp": 1764281406.0155036
+    },
+    "time": 1764281406.01551
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 32,
+      "fcp_ms": "N/A",
+      "ts": 1764281424938
+    },
+    "system_snapshot": {
+      "cpu_percent": 37.5,
+      "ram_total": 8361132032,
+      "ram_used": 6894002176,
+      "ram_free": 1467129856,
+      "ram_percent": 82.5,
+      "swap_total": 4088807424,
+      "swap_used": 1361481728,
+      "timestamp": 1764281425.056046
+    },
+    "time": 1764281425.0560539
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/",
+    "time": 1764297583.0142899,
+    "stats": {
+      "url": "https://www.google.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 184,
+      "fcp_ms": 92,
+      "ts": 1764297583212
+    },
+    "system_snapshot": {
+      "cpu_percent": 12.0,
+      "ram_total": 8361132032,
+      "ram_used": 7579639808,
+      "ram_free": 781492224,
+      "ram_percent": 90.7,
+      "swap_total": 2388717568,
+      "swap_used": 515477504,
+      "timestamp": 1764297583.3386378
+    },
+    "time": 1764297583.3386486
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 763,
+      "fcp_ms": 636,
+      "ts": 1764297602259
+    },
+    "system_snapshot": {
+      "cpu_percent": 0.0,
+      "ram_total": 8361132032,
+      "ram_used": 7505014784,
+      "ram_free": 856117248,
+      "ram_percent": 89.8,
+      "swap_total": 2388717568,
+      "swap_used": 515444736,
+      "timestamp": 1764297602.3679492
+    },
+    "time": 1764297602.3679624
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/",
+    "time": 1764298264.4980237,
+    "stats": {
+      "url": "https://www.google.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 179,
+      "fcp_ms": 36,
+      "ts": 1764298265038
+    },
+    "system_snapshot": {
+      "cpu_percent": 24.0,
+      "ram_total": 8361132032,
+      "ram_used": 7482548224,
+      "ram_free": 878583808,
+      "ram_percent": 89.5,
+      "swap_total": 2388717568,
+      "swap_used": 580448256,
+      "timestamp": 1764298265.1528056
+    },
+    "time": 1764298265.1528141
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 759,
+      "fcp_ms": 628,
+      "ts": 1764298277920
+    },
+    "system_snapshot": {
+      "cpu_percent": 14.8,
+      "ram_total": 8361132032,
+      "ram_used": 7499186176,
+      "ram_free": 861945856,
+      "ram_percent": 89.7,
+      "swap_total": 2388717568,
+      "swap_used": 579923968,
+      "timestamp": 1764298278.0307817
+    },
+    "time": 1764298278.030788
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.youtube.com/?tab=w1",
+    "time": 1764298387.3677776,
+    "stats": {
+      "url": "https://www.youtube.com/?tab=w1",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.youtube.com/?tab=w1",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.youtube.com/?tab=w1",
+      "type": "Optimized",
+      "load_time_ms": 3876,
+      "fcp_ms": 1380,
+      "ts": 1764298391329
+    },
+    "system_snapshot": {
+      "cpu_percent": 96.6,
+      "ram_total": 8361132032,
+      "ram_used": 7688855552,
+      "ram_free": 672276480,
+      "ram_percent": 92.0,
+      "swap_total": 2388717568,
+      "swap_used": 541425664,
+      "timestamp": 1764298391.4407022
+    },
+    "time": 1764298391.4407086
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.youtube.com/?tab=w1",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.youtube.com/?tab=w1",
+      "type": "Optimized",
+      "load_time_ms": 182,
+      "fcp_ms": 76,
+      "ts": 1764298397003
+    },
+    "system_snapshot": {
+      "cpu_percent": 37.5,
+      "ram_total": 8361132032,
+      "ram_used": 7702142976,
+      "ram_free": 658989056,
+      "ram_percent": 92.1,
+      "swap_total": 2388717568,
+      "swap_used": 541425664,
+      "timestamp": 1764298397.106757
+    },
+    "time": 1764298397.1067746
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.youtube.com/?tab=w1",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.youtube.com/?tab=w1",
+      "type": "Optimized",
+      "load_time_ms": 744,
+      "fcp_ms": 628,
+      "ts": 1764298405628
+    },
+    "system_snapshot": {
+      "cpu_percent": 7.4,
+      "ram_total": 8361132032,
+      "ram_used": 7640518656,
+      "ram_free": 720613376,
+      "ram_percent": 91.4,
+      "swap_total": 2388717568,
+      "swap_used": 541425664,
+      "timestamp": 1764298405.735667
+    },
+    "time": 1764298405.7356753
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/",
+    "time": 1764298616.0196006,
+    "stats": {
+      "url": "https://www.google.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 175,
+      "fcp_ms": 56,
+      "ts": 1764298616232
+    },
+    "system_snapshot": {
+      "cpu_percent": 51.9,
+      "ram_total": 8361132032,
+      "ram_used": 7137132544,
+      "ram_free": 1223999488,
+      "ram_percent": 85.4,
+      "swap_total": 2388717568,
+      "swap_used": 738938880,
+      "timestamp": 1764298616.3436055
+    },
+    "time": 1764298616.343614
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/",
+      "type": "Optimized",
+      "load_time_ms": 1200,
+      "fcp_ms": 1036,
+      "ts": 1764298856537
+    },
+    "system_snapshot": {
+      "cpu_percent": 30.8,
+      "ram_total": 8361132032,
+      "ram_used": 6974861312,
+      "ram_free": 1386270720,
+      "ram_percent": 83.4,
+      "swap_total": 2388717568,
+      "swap_used": 731660288,
+      "timestamp": 1764298856.6482222
+    },
+    "time": 1764298856.6482341
+  },
+  {
+    "type": "kill",
+    "pid": 2128,
+    "ok": true,
+    "time": 1764298879.403088
+  },
+  {
+    "type": "kill",
+    "pid": 16244,
+    "ok": true,
+    "time": 1764298889.3340986
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.amazon.in/s?k=join+amazon+prime&adgrpid=1327112148528381&hvadid=82944775541359&hvbmt=bb&hvdev=c&hvlocphy=157955&hvnetw=o&hvqmt=b&hvtargid=kwd-82945393014646%3Aloc-90&hydadcr=5626_2377281&mcid=3861a9d242543041b997efa1f39279d3&tag=msndeskstdin-21&ref=pd_sl_9ntprzamt3_b",
+    "time": 1764298941.2541857,
+    "stats": {
+      "url": "https://www.amazon.in/s?k=join+amazon+prime&adgrpid=1327112148528381&hvadid=82944775541359&hvbmt=bb&hvdev=c&hvlocphy=157955&hvnetw=o&hvqmt=b&hvtargid=kwd-82945393014646%3Aloc-90&hydadcr=5626_2377281&mcid=3861a9d242543041b997efa1f39279d3&tag=msndeskstdin-21&ref=pd_sl_9ntprzamt3_b",
+      "decision": {
+        "maml": false,
+        "muzeel": false,
+        "level": 1
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.amazon.in/s?k=join+amazon+prime&adgrpid=1327112148528381&hvadid=82944775541359&hvbmt=bb&hvdev=c&hvlocphy=157955&hvnetw=o&hvqmt=b&hvtargid=kwd-82945393014646%3Aloc-90&hydadcr=5626_2377281&mcid=3861a9d242543041b997efa1f39279d3&tag=msndeskstdin-21&ref=pd_sl_9ntprzamt3_b",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.amazon.in/s?k=join+amazon+prime&adgrpid=1327112148528381&hvadid=82944775541359&hvbmt=bb&hvdev=c&hvlocphy=157955&hvnetw=o&hvqmt=b&hvtargid=kwd-82945393014646%3Aloc-90&hydadcr=5626_2377281&mcid=3861a9d242543041b997efa1f39279d3&tag=msndeskstdin-21&ref=pd_sl_9ntprzamt3_b",
+      "type": "Optimized",
+      "load_time_ms": 2345,
+      "fcp_ms": 700,
+      "ts": 1764298943667
+    },
+    "system_snapshot": {
+      "cpu_percent": 85.7,
+      "ram_total": 8361132032,
+      "ram_used": 7313567744,
+      "ram_free": 1047564288,
+      "ram_percent": 87.5,
+      "swap_total": 2388717568,
+      "swap_used": 631230464,
+      "timestamp": 1764298943.7832322
+    },
+    "time": 1764298943.7832425
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MToxMzY3MjY1MDk1NTk5NzU4OjE3NjQyOTg5Mzk6c3BfYXRmOjMwMDc2NjA4MzMyNjYzMjo6MDo6&url=%2FEva-Yes-Multivitamins-all-Resveratrol%2Fdp%2FB0DK8XMGGP%2Fref%3Dsr_1_1_sspa%3Fadgrpid%3D1327112148528381%26dib%3DeyJ2IjoiMSJ9.I3LlUsI_628ZhkjeTzY73qyr7xyBMFSY8-0t6VHJVBepCuJ5jFxo9XISMzOpDsP1jn1AqbSosg8CzwZZFBK5R9slziqwAmAcyn3l_2onfb1_ti5gtcBbCXRumMjEyXtCSZRBslR9seVMp2S6MX9DgZacbjoZqVSM0qnmbslimTVnj69R08GgWURnJPz4_JbFhH79FxPI1CyhP2myiD3EfCPBrWe1LRSfPDsfK__Qf8AxZ9Dn7ONrZFLroEeuSSnQbGLKepDmWO7fMJ9POPTqetXKsj2iYhWmybMRZKs_q_I.zvFU6PEVPi5dqbpx0q0mKG7ufVai39IHwz1W12_JvMo%26dib_tag%3Dse%26hvadid%3D82944775541359%26hvbmt%3Dbb%26hvdev%3Dc%26hvlocphy%3D157955%26hvnetw%3Do%26hvqmt%3Db%26hvtargid%3Dkwd-82945393014646%253Aloc-90%26hydadcr%3D5626_2377281%26keywords%3Djoin%2Bamazon%2Bprime%26mcid%3D3861a9d242543041b997efa1f39279d3%26qid%3D1764298939%26sr%3D8-1-spons%26aref%3DXvADA6zjBZ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=XvADA6zjBZ&sp_cr=ZAZ",
+    "time": 1764298950.0811827,
+    "stats": {
+      "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MToxMzY3MjY1MDk1NTk5NzU4OjE3NjQyOTg5Mzk6c3BfYXRmOjMwMDc2NjA4MzMyNjYzMjo6MDo6&url=%2FEva-Yes-Multivitamins-all-Resveratrol%2Fdp%2FB0DK8XMGGP%2Fref%3Dsr_1_1_sspa%3Fadgrpid%3D1327112148528381%26dib%3DeyJ2IjoiMSJ9.I3LlUsI_628ZhkjeTzY73qyr7xyBMFSY8-0t6VHJVBepCuJ5jFxo9XISMzOpDsP1jn1AqbSosg8CzwZZFBK5R9slziqwAmAcyn3l_2onfb1_ti5gtcBbCXRumMjEyXtCSZRBslR9seVMp2S6MX9DgZacbjoZqVSM0qnmbslimTVnj69R08GgWURnJPz4_JbFhH79FxPI1CyhP2myiD3EfCPBrWe1LRSfPDsfK__Qf8AxZ9Dn7ONrZFLroEeuSSnQbGLKepDmWO7fMJ9POPTqetXKsj2iYhWmybMRZKs_q_I.zvFU6PEVPi5dqbpx0q0mKG7ufVai39IHwz1W12_JvMo%26dib_tag%3Dse%26hvadid%3D82944775541359%26hvbmt%3Dbb%26hvdev%3Dc%26hvlocphy%3D157955%26hvnetw%3Do%26hvqmt%3Db%26hvtargid%3Dkwd-82945393014646%253Aloc-90%26hydadcr%3D5626_2377281%26keywords%3Djoin%2Bamazon%2Bprime%26mcid%3D3861a9d242543041b997efa1f39279d3%26qid%3D1764298939%26sr%3D8-1-spons%26aref%3DXvADA6zjBZ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=XvADA6zjBZ&sp_cr=ZAZ",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 251,
+        "original_length": 1712386,
+        "optimized_length": 1279173
+      }
+    }
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MToxMzY3MjY1MDk1NTk5NzU4OjE3NjQyOTg5Mzk6c3BfYXRmOjMwMDc2NjA4MzMyNjYzMjo6MDo6&url=%2FEva-Yes-Multivitamins-all-Resveratrol%2Fdp%2FB0DK8XMGGP%2Fref%3Dsr_1_1_sspa%3Fadgrpid%3D1327112148528381%26dib%3DeyJ2IjoiMSJ9.I3LlUsI_628ZhkjeTzY73qyr7xyBMFSY8-0t6VHJVBepCuJ5jFxo9XISMzOpDsP1jn1AqbSosg8CzwZZFBK5R9slziqwAmAcyn3l_2onfb1_ti5gtcBbCXRumMjEyXtCSZRBslR9seVMp2S6MX9DgZacbjoZqVSM0qnmbslimTVnj69R08GgWURnJPz4_JbFhH79FxPI1CyhP2myiD3EfCPBrWe1LRSfPDsfK__Qf8AxZ9Dn7ONrZFLroEeuSSnQbGLKepDmWO7fMJ9POPTqetXKsj2iYhWmybMRZKs_q_I.zvFU6PEVPi5dqbpx0q0mKG7ufVai39IHwz1W12_JvMo%26dib_tag%3Dse%26hvadid%3D82944775541359%26hvbmt%3Dbb%26hvdev%3Dc%26hvlocphy%3D157955%26hvnetw%3Do%26hvqmt%3Db%26hvtargid%3Dkwd-82945393014646%253Aloc-90%26hydadcr%3D5626_2377281%26keywords%3Djoin%2Bamazon%2Bprime%26mcid%3D3861a9d242543041b997efa1f39279d3%26qid%3D1764298939%26sr%3D8-1-spons%26aref%3DXvADA6zjBZ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=XvADA6zjBZ&sp_cr=ZAZ",
+    "time": 1764298953.0638049,
+    "stats": {
+      "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MToxMzY3MjY1MDk1NTk5NzU4OjE3NjQyOTg5Mzk6c3BfYXRmOjMwMDc2NjA4MzMyNjYzMjo6MDo6&url=%2FEva-Yes-Multivitamins-all-Resveratrol%2Fdp%2FB0DK8XMGGP%2Fref%3Dsr_1_1_sspa%3Fadgrpid%3D1327112148528381%26dib%3DeyJ2IjoiMSJ9.I3LlUsI_628ZhkjeTzY73qyr7xyBMFSY8-0t6VHJVBepCuJ5jFxo9XISMzOpDsP1jn1AqbSosg8CzwZZFBK5R9slziqwAmAcyn3l_2onfb1_ti5gtcBbCXRumMjEyXtCSZRBslR9seVMp2S6MX9DgZacbjoZqVSM0qnmbslimTVnj69R08GgWURnJPz4_JbFhH79FxPI1CyhP2myiD3EfCPBrWe1LRSfPDsfK__Qf8AxZ9Dn7ONrZFLroEeuSSnQbGLKepDmWO7fMJ9POPTqetXKsj2iYhWmybMRZKs_q_I.zvFU6PEVPi5dqbpx0q0mKG7ufVai39IHwz1W12_JvMo%26dib_tag%3Dse%26hvadid%3D82944775541359%26hvbmt%3Dbb%26hvdev%3Dc%26hvlocphy%3D157955%26hvnetw%3Do%26hvqmt%3Db%26hvtargid%3Dkwd-82945393014646%253Aloc-90%26hydadcr%3D5626_2377281%26keywords%3Djoin%2Bamazon%2Bprime%26mcid%3D3861a9d242543041b997efa1f39279d3%26qid%3D1764298939%26sr%3D8-1-spons%26aref%3DXvADA6zjBZ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=XvADA6zjBZ&sp_cr=ZAZ",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 249,
+        "original_length": 1341984,
+        "optimized_length": 920696
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MToxMzY3MjY1MDk1NTk5NzU4OjE3NjQyOTg5Mzk6c3BfYXRmOjMwMDc2NjA4MzMyNjYzMjo6MDo6&url=%2FEva-Yes-Multivitamins-all-Resveratrol%2Fdp%2FB0DK8XMGGP%2Fref%3Dsr_1_1_sspa%3Fadgrpid%3D1327112148528381%26dib%3DeyJ2IjoiMSJ9.I3LlUsI_628ZhkjeTzY73qyr7xyBMFSY8-0t6VHJVBepCuJ5jFxo9XISMzOpDsP1jn1AqbSosg8CzwZZFBK5R9slziqwAmAcyn3l_2onfb1_ti5gtcBbCXRumMjEyXtCSZRBslR9seVMp2S6MX9DgZacbjoZqVSM0qnmbslimTVnj69R08GgWURnJPz4_JbFhH79FxPI1CyhP2myiD3EfCPBrWe1LRSfPDsfK__Qf8AxZ9Dn7ONrZFLroEeuSSnQbGLKepDmWO7fMJ9POPTqetXKsj2iYhWmybMRZKs_q_I.zvFU6PEVPi5dqbpx0q0mKG7ufVai39IHwz1W12_JvMo%26dib_tag%3Dse%26hvadid%3D82944775541359%26hvbmt%3Dbb%26hvdev%3Dc%26hvlocphy%3D157955%26hvnetw%3Do%26hvqmt%3Db%26hvtargid%3Dkwd-82945393014646%253Aloc-90%26hydadcr%3D5626_2377281%26keywords%3Djoin%2Bamazon%2Bprime%26mcid%3D3861a9d242543041b997efa1f39279d3%26qid%3D1764298939%26sr%3D8-1-spons%26aref%3DXvADA6zjBZ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=XvADA6zjBZ&sp_cr=ZAZ",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MToxMzY3MjY1MDk1NTk5NzU4OjE3NjQyOTg5Mzk6c3BfYXRmOjMwMDc2NjA4MzMyNjYzMjo6MDo6&url=%2FEva-Yes-Multivitamins-all-Resveratrol%2Fdp%2FB0DK8XMGGP%2Fref%3Dsr_1_1_sspa%3Fadgrpid%3D1327112148528381%26dib%3DeyJ2IjoiMSJ9.I3LlUsI_628ZhkjeTzY73qyr7xyBMFSY8-0t6VHJVBepCuJ5jFxo9XISMzOpDsP1jn1AqbSosg8CzwZZFBK5R9slziqwAmAcyn3l_2onfb1_ti5gtcBbCXRumMjEyXtCSZRBslR9seVMp2S6MX9DgZacbjoZqVSM0qnmbslimTVnj69R08GgWURnJPz4_JbFhH79FxPI1CyhP2myiD3EfCPBrWe1LRSfPDsfK__Qf8AxZ9Dn7ONrZFLroEeuSSnQbGLKepDmWO7fMJ9POPTqetXKsj2iYhWmybMRZKs_q_I.zvFU6PEVPi5dqbpx0q0mKG7ufVai39IHwz1W12_JvMo%26dib_tag%3Dse%26hvadid%3D82944775541359%26hvbmt%3Dbb%26hvdev%3Dc%26hvlocphy%3D157955%26hvnetw%3Do%26hvqmt%3Db%26hvtargid%3Dkwd-82945393014646%253Aloc-90%26hydadcr%3D5626_2377281%26keywords%3Djoin%2Bamazon%2Bprime%26mcid%3D3861a9d242543041b997efa1f39279d3%26qid%3D1764298939%26sr%3D8-1-spons%26aref%3DXvADA6zjBZ%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=XvADA6zjBZ&sp_cr=ZAZ",
+      "type": "Optimized",
+      "load_time_ms": 8809,
+      "fcp_ms": 2924,
+      "ts": 1764298962052
+    },
+    "system_snapshot": {
+      "cpu_percent": 20.0,
+      "ram_total": 8361132032,
+      "ram_used": 7362109440,
+      "ram_free": 999022592,
+      "ram_percent": 88.1,
+      "swap_total": 2388717568,
+      "swap_used": 631230464,
+      "timestamp": 1764298962.1577084
+    },
+    "time": 1764298962.1577158
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.flipkart.com/",
+    "time": 1764299125.3667517,
+    "stats": {
+      "url": "https://www.flipkart.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 21,
+        "original_length": 1036912,
+        "optimized_length": 512693
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.flipkart.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.flipkart.com/",
+      "type": "Optimized",
+      "load_time_ms": 1273,
+      "fcp_ms": 440,
+      "ts": 1764299126696
+    },
+    "system_snapshot": {
+      "cpu_percent": 95.8,
+      "ram_total": 8361132032,
+      "ram_used": 7239077888,
+      "ram_free": 1122054144,
+      "ram_percent": 86.6,
+      "swap_total": 2388717568,
+      "swap_used": 631656448,
+      "timestamp": 1764299126.8024087
+    },
+    "time": 1764299126.8024163
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.flipkart.com/computers/computer-peripherals/projectors/pr?sid=6bo%2Ctia%2C1hx&fm=neo%2Fmerchandising&iid=M_0cc842bf-96c6-4409-b385-b0a904682f33_2_372UD5BXDFYS_MC.ICU0BSHGNPBF&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_4_L2_view-all&cid=ICU0BSHGNPBF&p%5B%5D=facets.fulfilled_by%255B%255D%3DFlipkart%2BAssured&p%5B%5D=facets.brand%255B%255D%3DEgate&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTY5OTAiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJ0aXRsZSI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ0aXRsZSIsImluZmVyZW5jZVR5cGUiOiJUSVRMRSIsInZhbHVlcyI6WyJQcm9qZWN0b3IiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJoZXJvUGlkIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6Imhlcm9QaWQiLCJpbmZlcmVuY2VUeXBlIjoiUElEIiwidmFsdWUiOiJQUk9GU0ZYTlpWMkNBWlk2IiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fX19fQ%3D%3D",
+    "time": 1764299132.1396356,
+    "stats": {
+      "url": "https://www.flipkart.com/computers/computer-peripherals/projectors/pr?sid=6bo%2Ctia%2C1hx&fm=neo%2Fmerchandising&iid=M_0cc842bf-96c6-4409-b385-b0a904682f33_2_372UD5BXDFYS_MC.ICU0BSHGNPBF&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_4_L2_view-all&cid=ICU0BSHGNPBF&p%5B%5D=facets.fulfilled_by%255B%255D%3DFlipkart%2BAssured&p%5B%5D=facets.brand%255B%255D%3DEgate&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTY5OTAiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJ0aXRsZSI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ0aXRsZSIsImluZmVyZW5jZVR5cGUiOiJUSVRMRSIsInZhbHVlcyI6WyJQcm9qZWN0b3IiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJoZXJvUGlkIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6Imhlcm9QaWQiLCJpbmZlcmVuY2VUeXBlIjoiUElEIiwidmFsdWUiOiJQUk9GU0ZYTlpWMkNBWlk2IiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fX19fQ%3D%3D",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 16,
+        "original_length": 192694,
+        "optimized_length": 178640
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.flipkart.com/computers/computer-peripherals/projectors/pr?sid=6bo%2Ctia%2C1hx&fm=neo%2Fmerchandising&iid=M_0cc842bf-96c6-4409-b385-b0a904682f33_2_372UD5BXDFYS_MC.ICU0BSHGNPBF&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_4_L2_view-all&cid=ICU0BSHGNPBF&p%5B%5D=facets.fulfilled_by%255B%255D%3DFlipkart%2BAssured&p%5B%5D=facets.brand%255B%255D%3DEgate&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTY5OTAiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJ0aXRsZSI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ0aXRsZSIsImluZmVyZW5jZVR5cGUiOiJUSVRMRSIsInZhbHVlcyI6WyJQcm9qZWN0b3IiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJoZXJvUGlkIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6Imhlcm9QaWQiLCJpbmZlcmVuY2VUeXBlIjoiUElEIiwidmFsdWUiOiJQUk9GU0ZYTlpWMkNBWlk2IiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fX19fQ%3D%3D",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.flipkart.com/computers/computer-peripherals/projectors/pr?sid=6bo%2Ctia%2C1hx&fm=neo%2Fmerchandising&iid=M_0cc842bf-96c6-4409-b385-b0a904682f33_2_372UD5BXDFYS_MC.ICU0BSHGNPBF&otracker1=hp_rich_navigation_PINNED_neo%2Fmerchandising_NA_NAV_EXPANDABLE_navigationCard_cc_4_L2_view-all&cid=ICU0BSHGNPBF&p%5B%5D=facets.fulfilled_by%255B%255D%3DFlipkart%2BAssured&p%5B%5D=facets.brand%255B%255D%3DEgate&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTY5OTAiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJ0aXRsZSI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ0aXRsZSIsImluZmVyZW5jZVR5cGUiOiJUSVRMRSIsInZhbHVlcyI6WyJQcm9qZWN0b3IiXSwidmFsdWVUeXBlIjoiTVVMVElfVkFMVUVEIn19LCJoZXJvUGlkIjp7InNpbmdsZVZhbHVlQXR0cmlidXRlIjp7ImtleSI6Imhlcm9QaWQiLCJpbmZlcmVuY2VUeXBlIjoiUElEIiwidmFsdWUiOiJQUk9GU0ZYTlpWMkNBWlk2IiwidmFsdWVUeXBlIjoiU0lOR0xFX1ZBTFVFRCJ9fX19fQ%3D%3D",
+      "type": "Optimized",
+      "load_time_ms": 2103,
+      "fcp_ms": 540,
+      "ts": 1764299134290
+    },
+    "system_snapshot": {
+      "cpu_percent": 32.0,
+      "ram_total": 8361132032,
+      "ram_used": 7201591296,
+      "ram_free": 1159540736,
+      "ram_percent": 86.1,
+      "swap_total": 2388717568,
+      "swap_used": 631656448,
+      "timestamp": 1764299134.3967004
+    },
+    "time": 1764299134.3967092
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.flipkart.com/",
+    "time": 1764299150.8370926,
+    "stats": {
+      "url": "https://www.flipkart.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 21,
+        "original_length": 1036580,
+        "optimized_length": 512333
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.flipkart.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.flipkart.com/",
+      "type": "Optimized",
+      "load_time_ms": 1306,
+      "fcp_ms": 516,
+      "ts": 1764299152177
+    },
+    "system_snapshot": {
+      "cpu_percent": 4.0,
+      "ram_total": 8361132032,
+      "ram_used": 7162552320,
+      "ram_free": 1198579712,
+      "ram_percent": 85.7,
+      "swap_total": 2388717568,
+      "swap_used": 631656448,
+      "timestamp": 1764299152.2826664
+    },
+    "time": 1764299152.282674
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.flipkart.com/mobile-phones-store?param=4111&fm=neo%2Fmerchandising&iid=M_8a419fae-21db-44b8-9a5f-a29cf38f4266_1_X1NCR146KC29_MC.AH1NTIJZ241Z&cid=AH1NTIJZ241Z",
+    "time": 1764299159.9934692,
+    "stats": {
+      "url": "https://www.flipkart.com/mobile-phones-store?param=4111&fm=neo%2Fmerchandising&iid=M_8a419fae-21db-44b8-9a5f-a29cf38f4266_1_X1NCR146KC29_MC.AH1NTIJZ241Z&cid=AH1NTIJZ241Z",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 15,
+        "original_length": 213450,
+        "optimized_length": 203904
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.flipkart.com/mobile-phones-store?param=4111&fm=neo%2Fmerchandising&iid=M_8a419fae-21db-44b8-9a5f-a29cf38f4266_1_X1NCR146KC29_MC.AH1NTIJZ241Z&cid=AH1NTIJZ241Z",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.flipkart.com/mobile-phones-store?param=4111&fm=neo%2Fmerchandising&iid=M_8a419fae-21db-44b8-9a5f-a29cf38f4266_1_X1NCR146KC29_MC.AH1NTIJZ241Z&cid=AH1NTIJZ241Z",
+      "type": "Optimized",
+      "load_time_ms": 4193,
+      "fcp_ms": 412,
+      "ts": 1764299164252
+    },
+    "system_snapshot": {
+      "cpu_percent": 11.5,
+      "ram_total": 8361132032,
+      "ram_used": 7137017856,
+      "ram_free": 1224114176,
+      "ram_percent": 85.4,
+      "swap_total": 2388717568,
+      "swap_used": 631123968,
+      "timestamp": 1764299164.358653
+    },
+    "time": 1764299164.358661
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.primevideo.com/collection/IncludedwithPrime",
+    "time": 1764299224.2306952,
+    "stats": {
+      "url": "https://www.primevideo.com/collection/IncludedwithPrime",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 36,
+        "original_length": 1363880,
+        "optimized_length": 567564
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.primevideo.com/collection/IncludedwithPrime",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.primevideo.com/collection/IncludedwithPrime",
+      "type": "Optimized",
+      "load_time_ms": 1144,
+      "fcp_ms": 656,
+      "ts": 1764299225477
+    },
+    "system_snapshot": {
+      "cpu_percent": 8.0,
+      "ram_total": 8361132032,
+      "ram_used": 7217668096,
+      "ram_free": 1143463936,
+      "ram_percent": 86.3,
+      "swap_total": 2388717568,
+      "swap_used": 656015360,
+      "timestamp": 1764299225.5924735
+    },
+    "time": 1764299225.5924823
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.primevideo.com/detail/0OQLX86W1PXLU0CRSWPE7L2UL1/ref=atv_hm_hom_c_zbfcqv_brws_3_2?jic=8%7CEgRzdm9k",
+    "time": 1764299242.6708758,
+    "stats": {
+      "url": "https://www.primevideo.com/detail/0OQLX86W1PXLU0CRSWPE7L2UL1/ref=atv_hm_hom_c_zbfcqv_brws_3_2?jic=8%7CEgRzdm9k",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 37,
+        "original_length": 726082,
+        "optimized_length": 225039
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.primevideo.com/detail/0OQLX86W1PXLU0CRSWPE7L2UL1/ref=atv_hm_hom_c_zbfcqv_brws_3_2?jic=8%7CEgRzdm9k",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.primevideo.com/detail/0OQLX86W1PXLU0CRSWPE7L2UL1/ref=atv_hm_hom_c_zbfcqv_brws_3_2?jic=8%7CEgRzdm9k",
+      "type": "Optimized",
+      "load_time_ms": 1047,
+      "fcp_ms": 524,
+      "ts": 1764299243756
+    },
+    "system_snapshot": {
+      "cpu_percent": 46.2,
+      "ram_total": 8361132032,
+      "ram_used": 7199424512,
+      "ram_free": 1161707520,
+      "ram_percent": 86.1,
+      "swap_total": 2388717568,
+      "swap_used": 656015360,
+      "timestamp": 1764299243.8611252
+    },
+    "time": 1764299243.861133
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.primevideo.com/auth-redirect/ref=atv_dp_atf_mv_signup_prime_bb_t1UQAAAAAA0wg0?signin=1&returnUrl=%2Foffers%2Fref%3Datv_dp_atf_mv_signup_prime_bb_t1UQAAAAAA0wg0%3Fforce_return_url%3D1%26cGTI%3Damzn1.dv.gti.a1dfaeeb-92f1-41ab-8a69-2229673dd855%26return_url%3D%252Fdetail%252F0OQLX86W1PXLU0CRSWPE7L2UL1%252Fref%253Datv_dp_sign_suc",
+    "time": 1764299255.7345297,
+    "stats": {
+      "url": "https://www.primevideo.com/auth-redirect/ref=atv_dp_atf_mv_signup_prime_bb_t1UQAAAAAA0wg0?signin=1&returnUrl=%2Foffers%2Fref%3Datv_dp_atf_mv_signup_prime_bb_t1UQAAAAAA0wg0%3Fforce_return_url%3D1%26cGTI%3Damzn1.dv.gti.a1dfaeeb-92f1-41ab-8a69-2229673dd855%26return_url%3D%252Fdetail%252F0OQLX86W1PXLU0CRSWPE7L2UL1%252Fref%253Datv_dp_sign_suc",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 22,
+        "original_length": 117353,
+        "optimized_length": 15785
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.primevideo.com/auth-redirect/ref=atv_dp_atf_mv_signup_prime_bb_t1UQAAAAAA0wg0?signin=1&returnUrl=%2Foffers%2Fref%3Datv_dp_atf_mv_signup_prime_bb_t1UQAAAAAA0wg0%3Fforce_return_url%3D1%26cGTI%3Damzn1.dv.gti.a1dfaeeb-92f1-41ab-8a69-2229673dd855%26return_url%3D%252Fdetail%252F0OQLX86W1PXLU0CRSWPE7L2UL1%252Fref%253Datv_dp_sign_suc",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.primevideo.com/auth-redirect/ref=atv_dp_atf_mv_signup_prime_bb_t1UQAAAAAA0wg0?signin=1&returnUrl=%2Foffers%2Fref%3Datv_dp_atf_mv_signup_prime_bb_t1UQAAAAAA0wg0%3Fforce_return_url%3D1%26cGTI%3Damzn1.dv.gti.a1dfaeeb-92f1-41ab-8a69-2229673dd855%26return_url%3D%252Fdetail%252F0OQLX86W1PXLU0CRSWPE7L2UL1%252Fref%253Datv_dp_sign_suc",
+      "type": "Optimized",
+      "load_time_ms": 771,
+      "fcp_ms": 392,
+      "ts": 1764299256546
+    },
+    "system_snapshot": {
+      "cpu_percent": 0.0,
+      "ram_total": 8361132032,
+      "ram_used": 7186329600,
+      "ram_free": 1174802432,
+      "ram_percent": 85.9,
+      "swap_total": 2388717568,
+      "swap_used": 656015360,
+      "timestamp": 1764299256.6551547
+    },
+    "time": 1764299256.6551633
+  },
+  {
+    "type": "kill",
+    "pid": 7080,
+    "ok": true,
+    "time": 1764299293.0668204
+  },
+  {
+    "type": "kill",
+    "pid": 8308,
+    "ok": true,
+    "time": 1764299305.0477502
+  },
+  {
+    "type": "kill",
+    "pid": 16624,
+    "ok": true,
+    "time": 1764299312.7032592
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.youtube.com/?tab=w1",
+    "time": 1764299336.2513013,
+    "stats": {
+      "url": "https://www.youtube.com/?tab=w1",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 42,
+        "original_length": 723171,
+        "optimized_length": 33670
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.youtube.com/?tab=w1",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.youtube.com/?tab=w1",
+      "type": "Optimized",
+      "load_time_ms": 1071,
+      "fcp_ms": "N/A",
+      "ts": 1764299337359
+    },
+    "system_snapshot": {
+      "cpu_percent": 86.2,
+      "ram_total": 8361132032,
+      "ram_used": 6450475008,
+      "ram_free": 1910657024,
+      "ram_percent": 77.1,
+      "swap_total": 2388717568,
+      "swap_used": 655183872,
+      "timestamp": 1764299337.4694703
+    },
+    "time": 1764299337.469478
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.facebook.com/",
+    "time": 1764299372.4408371,
+    "stats": {
+      "url": "https://www.facebook.com/",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 18,
+        "original_length": 93443,
+        "optimized_length": 15755
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.facebook.com/",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.facebook.com/",
+      "type": "Optimized",
+      "load_time_ms": 2272,
+      "fcp_ms": 1748,
+      "ts": 1764299374763
+    },
+    "system_snapshot": {
+      "cpu_percent": 8.3,
+      "ram_total": 8361132032,
+      "ram_used": 6664880128,
+      "ram_free": 1696251904,
+      "ram_percent": 79.7,
+      "swap_total": 2388717568,
+      "swap_used": 654790656,
+      "timestamp": 1764299374.8678699
+    },
+    "time": 1764299374.8678782
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.facebook.com/candrodaya.tirtha.candakheri",
+    "time": 1764299450.748652,
+    "stats": {
+      "url": "https://www.facebook.com/candrodaya.tirtha.candakheri",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 83,
+        "original_length": 494079,
+        "optimized_length": 75306
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.facebook.com/candrodaya.tirtha.candakheri",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.facebook.com/candrodaya.tirtha.candakheri",
+      "type": "Optimized",
+      "load_time_ms": 1882,
+      "fcp_ms": "N/A",
+      "ts": 1764299452695
+    },
+    "system_snapshot": {
+      "cpu_percent": 33.3,
+      "ram_total": 8361132032,
+      "ram_used": 7050088448,
+      "ram_free": 1311043584,
+      "ram_percent": 84.3,
+      "swap_total": 2388717568,
+      "swap_used": 658853888,
+      "timestamp": 1764299452.9598272
+    },
+    "time": 1764299452.959835
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/search?q=ramayan&sca_esv=78842cc186ba7878&sxsrf=AE3TifMXfESYGGgCkKRXSq7Q7zSieIQa5Q%3A1764299491785&source=hp&ei=4xIpaffvLMSR4-EP6OuBoAM&iflsig=AOw8s4IAAAAAaSkg86YhHjyWAznpyXxRtc_bfSvGSJP5&ved=0ahUKEwi37e3j75ORAxXEyDgGHeh1ADQQ4dUDCBo&uact=5&oq=ramayan&gs_lp=Egdnd3Mtd2l6IgdyYW1heWFuMggQLhiABBixAzIIEC4YgAQYsQMyCBAAGIAEGLEDMggQLhiABBixAzIIEAAYgAQYsQMyCBAuGIAEGLEDMggQABiABBixAzIFEAAYgAQyBRAAGIAEMgUQABiABEjULlCfDlj-H3ABeACQAQCYAZwBoAGzB6oBAzAuN7gBA8gBAPgBAZgCCKAC6AeoAgrCAg0QIxiABBgnGIoFGOoCwgIKEC4YAxjqAhiPAcICChAAGAMY6gIYjwHCAg4QLhiABBixAxjRAxjHAcICCxAAGIAEGLEDGIMBwgIOEAAYgAQYsQMYgwEYigXCAgUQLhiABMICERAuGIAEGLEDGNEDGIMBGMcBwgILEC4YgAQYsQMYgwHCAg4QLhiABBixAxiDARiKBZgDCvEFmQNFmCXxfc6SBwMxLjegB8VgsgcDMC43uAfeB8IHBTAuMS43yAco&sclient=gws-wiz",
+    "time": 1764299520.1135428,
+    "stats": {
+      "url": "https://www.google.com/search?q=ramayan&sca_esv=78842cc186ba7878&sxsrf=AE3TifMXfESYGGgCkKRXSq7Q7zSieIQa5Q%3A1764299491785&source=hp&ei=4xIpaffvLMSR4-EP6OuBoAM&iflsig=AOw8s4IAAAAAaSkg86YhHjyWAznpyXxRtc_bfSvGSJP5&ved=0ahUKEwi37e3j75ORAxXEyDgGHeh1ADQQ4dUDCBo&uact=5&oq=ramayan&gs_lp=Egdnd3Mtd2l6IgdyYW1heWFuMggQLhiABBixAzIIEC4YgAQYsQMyCBAAGIAEGLEDMggQLhiABBixAzIIEAAYgAQYsQMyCBAuGIAEGLEDMggQABiABBixAzIFEAAYgAQyBRAAGIAEMgUQABiABEjULlCfDlj-H3ABeACQAQCYAZwBoAGzB6oBAzAuN7gBA8gBAPgBAZgCCKAC6AeoAgrCAg0QIxiABBgnGIoFGOoCwgIKEC4YAxjqAhiPAcICChAAGAMY6gIYjwHCAg4QLhiABBixAxjRAxjHAcICCxAAGIAEGLEDGIMBwgIOEAAYgAQYsQMYgwEYigXCAgUQLhiABMICERAuGIAEGLEDGNEDGIMBGMcBwgILEC4YgAQYsQMYgwHCAg4QLhiABBixAxiDARiKBZgDCvEFmQNFmCXxfc6SBwMxLjegB8VgsgcDMC43uAfeB8IHBTAuMS43yAco&sclient=gws-wiz",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 5,
+        "original_length": 85217,
+        "optimized_length": 1927
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/search?q=ramayan&sca_esv=78842cc186ba7878&sxsrf=AE3TifMXfESYGGgCkKRXSq7Q7zSieIQa5Q%3A1764299491785&source=hp&ei=4xIpaffvLMSR4-EP6OuBoAM&iflsig=AOw8s4IAAAAAaSkg86YhHjyWAznpyXxRtc_bfSvGSJP5&ved=0ahUKEwi37e3j75ORAxXEyDgGHeh1ADQQ4dUDCBo&uact=5&oq=ramayan&gs_lp=Egdnd3Mtd2l6IgdyYW1heWFuMggQLhiABBixAzIIEC4YgAQYsQMyCBAAGIAEGLEDMggQLhiABBixAzIIEAAYgAQYsQMyCBAuGIAEGLEDMggQABiABBixAzIFEAAYgAQyBRAAGIAEMgUQABiABEjULlCfDlj-H3ABeACQAQCYAZwBoAGzB6oBAzAuN7gBA8gBAPgBAZgCCKAC6AeoAgrCAg0QIxiABBgnGIoFGOoCwgIKEC4YAxjqAhiPAcICChAAGAMY6gIYjwHCAg4QLhiABBixAxjRAxjHAcICCxAAGIAEGLEDGIMBwgIOEAAYgAQYsQMYgwEYigXCAgUQLhiABMICERAuGIAEGLEDGNEDGIMBGMcBwgILEC4YgAQYsQMYgwHCAg4QLhiABBixAxiDARiKBZgDCvEFmQNFmCXxfc6SBwMxLjegB8VgsgcDMC43uAfeB8IHBTAuMS43yAco&sclient=gws-wiz",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/search?q=ramayan&sca_esv=78842cc186ba7878&sxsrf=AE3TifMXfESYGGgCkKRXSq7Q7zSieIQa5Q%3A1764299491785&source=hp&ei=4xIpaffvLMSR4-EP6OuBoAM&iflsig=AOw8s4IAAAAAaSkg86YhHjyWAznpyXxRtc_bfSvGSJP5&ved=0ahUKEwi37e3j75ORAxXEyDgGHeh1ADQQ4dUDCBo&uact=5&oq=ramayan&gs_lp=Egdnd3Mtd2l6IgdyYW1heWFuMggQLhiABBixAzIIEC4YgAQYsQMyCBAAGIAEGLEDMggQLhiABBixAzIIEAAYgAQYsQMyCBAuGIAEGLEDMggQABiABBixAzIFEAAYgAQyBRAAGIAEMgUQABiABEjULlCfDlj-H3ABeACQAQCYAZwBoAGzB6oBAzAuN7gBA8gBAPgBAZgCCKAC6AeoAgrCAg0QIxiABBgnGIoFGOoCwgIKEC4YAxjqAhiPAcICChAAGAMY6gIYjwHCAg4QLhiABBixAxjRAxjHAcICCxAAGIAEGLEDGIMBwgIOEAAYgAQYsQMYgwEYigXCAgUQLhiABMICERAuGIAEGLEDGNEDGIMBGMcBwgILEC4YgAQYsQMYgwHCAg4QLhiABBixAxiDARiKBZgDCvEFmQNFmCXxfc6SBwMxLjegB8VgsgcDMC43uAfeB8IHBTAuMS43yAco&sclient=gws-wiz",
+      "type": "Optimized",
+      "load_time_ms": 13,
+      "fcp_ms": "N/A",
+      "ts": 1764299520170
+    },
+    "system_snapshot": {
+      "cpu_percent": 4.2,
+      "ram_total": 8361132032,
+      "ram_used": 7145349120,
+      "ram_free": 1215782912,
+      "ram_percent": 85.5,
+      "swap_total": 2388717568,
+      "swap_used": 618938368,
+      "timestamp": 1764299520.2737186
+    },
+    "time": 1764299520.273727
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/search?sca_esv=78842cc186ba7878&sxsrf=AE3TifMQKyhbY_uqAw4UdMDPJKMP8aX7og:1764299499855&udm=2&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZ1Y6MJ25_tmWITc7uy4KIeiAkWG4OlBE2zyCTMjPbGmMU8EWskMk2JSE__efdUJ3x-dd8PyEzi5Y9BtPQcYyUv7GuNmpZ354rfFCZhkhiUx-5f_CqpVv5DSP3Og5vUJcKywO5t1OuNoF-z8Ep6mRS7P9mxNoNaT2dJI2INbth5lBpVQSNHXuavlLHdnuVQbXeXPEuRw&q=ramayan&sa=X&ved=2ahUKEwi4oN3n75ORAxVlzDgGHRrLNwQQtKgLegQIEhAB&biw=1358&bih=612&dpr=1",
+    "time": 1764299556.0303023,
+    "stats": {
+      "url": "https://www.google.com/search?sca_esv=78842cc186ba7878&sxsrf=AE3TifMQKyhbY_uqAw4UdMDPJKMP8aX7og:1764299499855&udm=2&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZ1Y6MJ25_tmWITc7uy4KIeiAkWG4OlBE2zyCTMjPbGmMU8EWskMk2JSE__efdUJ3x-dd8PyEzi5Y9BtPQcYyUv7GuNmpZ354rfFCZhkhiUx-5f_CqpVv5DSP3Og5vUJcKywO5t1OuNoF-z8Ep6mRS7P9mxNoNaT2dJI2INbth5lBpVQSNHXuavlLHdnuVQbXeXPEuRw&q=ramayan&sa=X&ved=2ahUKEwi4oN3n75ORAxVlzDgGHRrLNwQQtKgLegQIEhAB&biw=1358&bih=612&dpr=1",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 0,
+        "original_length": 34012,
+        "optimized_length": 34012
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/search?sca_esv=78842cc186ba7878&sxsrf=AE3TifMQKyhbY_uqAw4UdMDPJKMP8aX7og:1764299499855&udm=2&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZ1Y6MJ25_tmWITc7uy4KIeiAkWG4OlBE2zyCTMjPbGmMU8EWskMk2JSE__efdUJ3x-dd8PyEzi5Y9BtPQcYyUv7GuNmpZ354rfFCZhkhiUx-5f_CqpVv5DSP3Og5vUJcKywO5t1OuNoF-z8Ep6mRS7P9mxNoNaT2dJI2INbth5lBpVQSNHXuavlLHdnuVQbXeXPEuRw&q=ramayan&sa=X&ved=2ahUKEwi4oN3n75ORAxVlzDgGHRrLNwQQtKgLegQIEhAB&biw=1358&bih=612&dpr=1",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/search?sca_esv=78842cc186ba7878&sxsrf=AE3TifMQKyhbY_uqAw4UdMDPJKMP8aX7og:1764299499855&udm=2&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZ1Y6MJ25_tmWITc7uy4KIeiAkWG4OlBE2zyCTMjPbGmMU8EWskMk2JSE__efdUJ3x-dd8PyEzi5Y9BtPQcYyUv7GuNmpZ354rfFCZhkhiUx-5f_CqpVv5DSP3Og5vUJcKywO5t1OuNoF-z8Ep6mRS7P9mxNoNaT2dJI2INbth5lBpVQSNHXuavlLHdnuVQbXeXPEuRw&q=ramayan&sa=X&ved=2ahUKEwi4oN3n75ORAxVlzDgGHRrLNwQQtKgLegQIEhAB&biw=1358&bih=612&dpr=1",
+      "type": "Optimized",
+      "load_time_ms": 1427,
+      "fcp_ms": 52,
+      "ts": 1764299557502
+    },
+    "system_snapshot": {
+      "cpu_percent": 63.3,
+      "ram_total": 8361132032,
+      "ram_used": 7106187264,
+      "ram_free": 1254944768,
+      "ram_percent": 85.0,
+      "swap_total": 2388717568,
+      "swap_used": 618938368,
+      "timestamp": 1764299557.6087327
+    },
+    "time": 1764299557.60874
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/url?q=https://navbharattimes.indiatimes.com/photomazza/tv-photogalleries/20-pictures-from-ramanand-sagars-ramayan-a-visual-treat-before-doordarshan-teleacst/photoshow/74843211.cms&sa=U&ved=2ahUKEwjpjbmC8JORAxW3cmwGHd4wLAgQqoUBegQICxAB&usg=AOvVaw0yUp_ApIcI8xgC8v7LVKHX",
+    "time": 1764299562.533584,
+    "stats": {
+      "url": "https://www.google.com/url?q=https://navbharattimes.indiatimes.com/photomazza/tv-photogalleries/20-pictures-from-ramanand-sagars-ramayan-a-visual-treat-before-doordarshan-teleacst/photoshow/74843211.cms&sa=U&ved=2ahUKEwjpjbmC8JORAxW3cmwGHd4wLAgQqoUBegQICxAB&usg=AOvVaw0yUp_ApIcI8xgC8v7LVKHX",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 16,
+        "original_length": 168576,
+        "optimized_length": 114387
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/url?q=https://navbharattimes.indiatimes.com/photomazza/tv-photogalleries/20-pictures-from-ramanand-sagars-ramayan-a-visual-treat-before-doordarshan-teleacst/photoshow/74843211.cms&sa=U&ved=2ahUKEwjpjbmC8JORAxW3cmwGHd4wLAgQqoUBegQICxAB&usg=AOvVaw0yUp_ApIcI8xgC8v7LVKHX",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/url?q=https://navbharattimes.indiatimes.com/photomazza/tv-photogalleries/20-pictures-from-ramanand-sagars-ramayan-a-visual-treat-before-doordarshan-teleacst/photoshow/74843211.cms&sa=U&ved=2ahUKEwjpjbmC8JORAxW3cmwGHd4wLAgQqoUBegQICxAB&usg=AOvVaw0yUp_ApIcI8xgC8v7LVKHX",
+      "type": "Optimized",
+      "load_time_ms": 2576,
+      "fcp_ms": 116,
+      "ts": 1764299565155
+    },
+    "system_snapshot": {
+      "cpu_percent": 29.6,
+      "ram_total": 8361132032,
+      "ram_used": 7107158016,
+      "ram_free": 1253974016,
+      "ram_percent": 85.0,
+      "swap_total": 2388717568,
+      "swap_used": 618938368,
+      "timestamp": 1764299565.2629254
+    },
+    "time": 1764299565.2629344
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/url?q=https://navbharattimes.indiatimes.com/photomazza/tv-photogalleries/20-pictures-from-ramanand-sagars-ramayan-a-visual-treat-before-doordarshan-teleacst/photoshow/74843211.cms&sa=U&ved=2ahUKEwjpjbmC8JORAxW3cmwGHd4wLAgQqoUBegQICxAB&usg=AOvVaw0yUp_ApIcI8xgC8v7LVKHX",
+    "time": 1764299654.286144,
+    "stats": {
+      "url": "https://www.google.com/url?q=https://navbharattimes.indiatimes.com/photomazza/tv-photogalleries/20-pictures-from-ramanand-sagars-ramayan-a-visual-treat-before-doordarshan-teleacst/photoshow/74843211.cms&sa=U&ved=2ahUKEwjpjbmC8JORAxW3cmwGHd4wLAgQqoUBegQICxAB&usg=AOvVaw0yUp_ApIcI8xgC8v7LVKHX",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 16,
+        "original_length": 168576,
+        "optimized_length": 114387
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/url?q=https://navbharattimes.indiatimes.com/photomazza/tv-photogalleries/20-pictures-from-ramanand-sagars-ramayan-a-visual-treat-before-doordarshan-teleacst/photoshow/74843211.cms&sa=U&ved=2ahUKEwjpjbmC8JORAxW3cmwGHd4wLAgQqoUBegQICxAB&usg=AOvVaw0yUp_ApIcI8xgC8v7LVKHX",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/url?q=https://navbharattimes.indiatimes.com/photomazza/tv-photogalleries/20-pictures-from-ramanand-sagars-ramayan-a-visual-treat-before-doordarshan-teleacst/photoshow/74843211.cms&sa=U&ved=2ahUKEwjpjbmC8JORAxW3cmwGHd4wLAgQqoUBegQICxAB&usg=AOvVaw0yUp_ApIcI8xgC8v7LVKHX",
+      "type": "Optimized",
+      "load_time_ms": 1792,
+      "fcp_ms": 56,
+      "ts": 1764299656127
+    },
+    "system_snapshot": {
+      "cpu_percent": 14.8,
+      "ram_total": 8361132032,
+      "ram_used": 6885724160,
+      "ram_free": 1475407872,
+      "ram_percent": 82.4,
+      "swap_total": 2388717568,
+      "swap_used": 619102208,
+      "timestamp": 1764299656.2333217
+    },
+    "time": 1764299656.2333298
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/url?q=https://navbharattimes.indiatimes.com/photomazza/tv-photogalleries/20-pictures-from-ramanand-sagars-ramayan-a-visual-treat-before-doordarshan-teleacst/photoshow/74843211.cms&sa=U&ved=2ahUKEwjpjbmC8JORAxW3cmwGHd4wLAgQqoUBegQICxAB&usg=AOvVaw0yUp_ApIcI8xgC8v7LVKHX",
+    "time": 1764299659.2197082,
+    "stats": {
+      "url": "https://www.google.com/url?q=https://navbharattimes.indiatimes.com/photomazza/tv-photogalleries/20-pictures-from-ramanand-sagars-ramayan-a-visual-treat-before-doordarshan-teleacst/photoshow/74843211.cms&sa=U&ved=2ahUKEwjpjbmC8JORAxW3cmwGHd4wLAgQqoUBegQICxAB&usg=AOvVaw0yUp_ApIcI8xgC8v7LVKHX",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 16,
+        "original_length": 168576,
+        "optimized_length": 114387
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/url?q=https://navbharattimes.indiatimes.com/photomazza/tv-photogalleries/20-pictures-from-ramanand-sagars-ramayan-a-visual-treat-before-doordarshan-teleacst/photoshow/74843211.cms&sa=U&ved=2ahUKEwjpjbmC8JORAxW3cmwGHd4wLAgQqoUBegQICxAB&usg=AOvVaw0yUp_ApIcI8xgC8v7LVKHX",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/url?q=https://navbharattimes.indiatimes.com/photomazza/tv-photogalleries/20-pictures-from-ramanand-sagars-ramayan-a-visual-treat-before-doordarshan-teleacst/photoshow/74843211.cms&sa=U&ved=2ahUKEwjpjbmC8JORAxW3cmwGHd4wLAgQqoUBegQICxAB&usg=AOvVaw0yUp_ApIcI8xgC8v7LVKHX",
+      "type": "Optimized",
+      "load_time_ms": 1836,
+      "fcp_ms": 68,
+      "ts": 1764299661106
+    },
+    "system_snapshot": {
+      "cpu_percent": 20.0,
+      "ram_total": 8361132032,
+      "ram_used": 6895476736,
+      "ram_free": 1465655296,
+      "ram_percent": 82.5,
+      "swap_total": 2388717568,
+      "swap_used": 619102208,
+      "timestamp": 1764299661.2128913
+    },
+    "time": 1764299661.212899
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/search?sca_esv=78842cc186ba7878&sxsrf=AE3TifMQKyhbY_uqAw4UdMDPJKMP8aX7og:1764299499855&udm=2&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZ1Y6MJ25_tmWITc7uy4KIeiAkWG4OlBE2zyCTMjPbGmMU8EWskMk2JSE__efdUJ3x-dd8PyEzi5Y9BtPQcYyUv7GuNmpZ354rfFCZhkhiUx-5f_CqpVv5DSP3Og5vUJcKywO5t1OuNoF-z8Ep6mRS7P9mxNoNaT2dJI2INbth5lBpVQSNHXuavlLHdnuVQbXeXPEuRw&q=ramayan&sa=X&ved=2ahUKEwi4oN3n75ORAxVlzDgGHRrLNwQQtKgLegQIEhAB&biw=1358&bih=612&dpr=1",
+    "time": 1764299681.2996905,
+    "stats": {
+      "url": "https://www.google.com/search?sca_esv=78842cc186ba7878&sxsrf=AE3TifMQKyhbY_uqAw4UdMDPJKMP8aX7og:1764299499855&udm=2&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZ1Y6MJ25_tmWITc7uy4KIeiAkWG4OlBE2zyCTMjPbGmMU8EWskMk2JSE__efdUJ3x-dd8PyEzi5Y9BtPQcYyUv7GuNmpZ354rfFCZhkhiUx-5f_CqpVv5DSP3Og5vUJcKywO5t1OuNoF-z8Ep6mRS7P9mxNoNaT2dJI2INbth5lBpVQSNHXuavlLHdnuVQbXeXPEuRw&q=ramayan&sa=X&ved=2ahUKEwi4oN3n75ORAxVlzDgGHRrLNwQQtKgLegQIEhAB&biw=1358&bih=612&dpr=1",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 0,
+        "original_length": 34013,
+        "optimized_length": 34013
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/search?sca_esv=78842cc186ba7878&sxsrf=AE3TifMQKyhbY_uqAw4UdMDPJKMP8aX7og:1764299499855&udm=2&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZ1Y6MJ25_tmWITc7uy4KIeiAkWG4OlBE2zyCTMjPbGmMU8EWskMk2JSE__efdUJ3x-dd8PyEzi5Y9BtPQcYyUv7GuNmpZ354rfFCZhkhiUx-5f_CqpVv5DSP3Og5vUJcKywO5t1OuNoF-z8Ep6mRS7P9mxNoNaT2dJI2INbth5lBpVQSNHXuavlLHdnuVQbXeXPEuRw&q=ramayan&sa=X&ved=2ahUKEwi4oN3n75ORAxVlzDgGHRrLNwQQtKgLegQIEhAB&biw=1358&bih=612&dpr=1",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/search?sca_esv=78842cc186ba7878&sxsrf=AE3TifMQKyhbY_uqAw4UdMDPJKMP8aX7og:1764299499855&udm=2&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZ1Y6MJ25_tmWITc7uy4KIeiAkWG4OlBE2zyCTMjPbGmMU8EWskMk2JSE__efdUJ3x-dd8PyEzi5Y9BtPQcYyUv7GuNmpZ354rfFCZhkhiUx-5f_CqpVv5DSP3Og5vUJcKywO5t1OuNoF-z8Ep6mRS7P9mxNoNaT2dJI2INbth5lBpVQSNHXuavlLHdnuVQbXeXPEuRw&q=ramayan&sa=X&ved=2ahUKEwi4oN3n75ORAxVlzDgGHRrLNwQQtKgLegQIEhAB&biw=1358&bih=612&dpr=1",
+      "type": "Optimized",
+      "load_time_ms": 1237,
+      "fcp_ms": 44,
+      "ts": 1764299682577
+    },
+    "system_snapshot": {
+      "cpu_percent": 53.6,
+      "ram_total": 8361132032,
+      "ram_used": 6912299008,
+      "ram_free": 1448833024,
+      "ram_percent": 82.7,
+      "swap_total": 2388717568,
+      "swap_used": 613220351,
+      "timestamp": 1764299682.685699
+    },
+    "time": 1764299682.685706
+  },
+  {
+    "type": "optimize",
+    "url": "https://www.google.com/url?q=https://www.herzindagi.com/hindi/society-culture/ramayan-interesting-facts-article-212073&sa=U&ved=2ahUKEwi3rJ2-8JORAxXWcmwGHQNSIlcQqoUBegQIERAB&usg=AOvVaw3G4-rRuE7MdH4I9OQj0LAf",
+    "time": 1764299694.6228487,
+    "stats": {
+      "url": "https://www.google.com/url?q=https://www.herzindagi.com/hindi/society-culture/ramayan-interesting-facts-article-212073&sa=U&ved=2ahUKEwi3rJ2-8JORAxXWcmwGHQNSIlcQqoUBegQIERAB&usg=AOvVaw3G4-rRuE7MdH4I9OQj0LAf",
+      "decision": {
+        "maml": false,
+        "muzeel": true,
+        "level": 2
+      },
+      "muzeel": {
+        "pruned_script_blocks": 65,
+        "original_length": 266465,
+        "optimized_length": 55425
+      }
+    }
+  },
+  {
+    "type": "metrics",
+    "url": "https://www.google.com/url?q=https://www.herzindagi.com/hindi/society-culture/ramayan-interesting-facts-article-212073&sa=U&ved=2ahUKEwi3rJ2-8JORAxXWcmwGHQNSIlcQqoUBegQIERAB&usg=AOvVaw3G4-rRuE7MdH4I9OQj0LAf",
+    "client_metrics": {
+      "event": "page_load_complete",
+      "url": "https://www.google.com/url?q=https://www.herzindagi.com/hindi/society-culture/ramayan-interesting-facts-article-212073&sa=U&ved=2ahUKEwi3rJ2-8JORAxXWcmwGHQNSIlcQqoUBegQIERAB&usg=AOvVaw3G4-rRuE7MdH4I9OQj0LAf",
+      "type": "Optimized",
+      "load_time_ms": 1021,
+      "fcp_ms": 564,
+      "ts": 1764299695687
+    },
+    "system_snapshot": {
+      "cpu_percent": 0.0,
+      "ram_total": 8361132032,
+      "ram_used": 6911954944,
+      "ram_free": 1449177088,
+      "ram_percent": 82.7,
+      "swap_total": 2388717568,
+      "swap_used": 613220351,
+      "timestamp": 1764299695.7918477
+    },
+    "time": 1764299695.7918558
+  },
+  {
+    "type": "kill",
+    "pid": 8204,
+    "ok": true,
+    "time": 1764299775.068146
+  },
+  {
+    "type": "kill",
+    "pid": 13364,
+    "ok": true,
+    "time": 1764299784.0991068
+  },
+  {
+    "type": "kill",
+    "pid": 16616,
+    "ok": true,
+    "time": 1764299800.3665087
+  }
+]

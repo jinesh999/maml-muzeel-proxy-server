@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>MYPROJECT - Optimization Proxy Dashboard</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body class="theme-{{ theme }}">
+    <div id="app">
+        <header>
+            <h1>MYPROJECT — Intelligent Optimization Proxy Dashboard (P1-P17)</h1>
+        </header>
+
+        <section class="controls">
+            <label>URL to open (P17/P1):
+                <input id="urlInput" type="text" placeholder="https://www.google.com / https://example.com" value="https://example.com" />
+            </label>
+            <button id="openBtn">Open & Optimize</button>
+        </section>
+
+        <section class="meters">
+            <div class="meter status-green"> <h3>CPU Load (P8)</h3>
+                <div id="cpuVal">--%</div>
+            </div>
+            <div class="meter status-green">
+                <h3>RAM Usage (P8/F4)</h3>
+                <div id="ramVal">--%</div>
+            </div>
+            <div class="meter" style="width: 280px; text-align: left;">
+                <h3>Performance (P2/F1)</h3>
+                <div id="loadTimeDisplay" style="font-size: 14px; color: #444;">Click 'Open' to measure FCP/Load Time.</div>
+            </div>
+            <div class="meter" style="width: 300px; text-align: left;">
+                <h3>Heavy Browser Tabs (P9/F3)</h3>
+                <button id="listTabs" class="kill-btn">Check & List Memory Hogs</button>
+                <div id="tabsList" style="margin-top: 5px; font-size: 12px;"></div>
+            </div>
+        </section>
+
+        <section class="iframes">
+            <div>
+                <h2>Optimized (P3 MAML / P4 Muzeel)</h2>
+                <iframe id="optFrame" sandbox="allow-same-origin allow-scripts allow-forms" srcdoc=""></iframe>
+            </div>
+            <div>
+                <h2>Original via Proxy (P17)</h2>
+                <iframe id="origFrame" sandbox="allow-same-origin allow-scripts allow-forms" srcdoc=""></iframe>
+            </div>
+        </section>
+
+        <section class="logs">
+            <h3>P2 Logs Area</h3>
+            <button id="loadLogs">Load Recent Logs</button>
+            <pre id="logsArea"></pre>
+        </section>
+    </div>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
